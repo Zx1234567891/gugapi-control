@@ -2,6 +2,12 @@
 
 面向 GUGAPi MSPM0G3519 主控与 GUGA CAN 1.6 双轮节点的现代化上位机界面原型。采用苹果式浅色工作台、全屏卡片布局、Three.js 实时模型，以及“整形科技 · int”科技开屏动画。
 
+## 在线预览
+
+[打开 GitHub Pages 在线界面](https://zx1234567891.github.io/gugapi-control/)
+
+仓库通过 `.github/workflows/deploy-pages.yml` 自动执行依赖安装、生产构建和 GitHub Pages 部署。推送到 `main` 或在 Actions 中手动触发即可更新。
+
 ## 功能
 
 - **启动序列**：粒子网络、雷达扫描、动态进度、任意键或点击进入、跳过动画。
